@@ -1456,6 +1456,7 @@ static bool rtl8365mb_interface_is_serdes(phy_interface_t interface)
 }
 
 static void rtl8365mb_pcs_get_state(struct phylink_pcs *pcs,
+				    unsigned int neg_mode,
 				    struct phylink_link_state *state)
 {
 	struct rtl8365mb *mb = pcs_to_rtl8365mb(pcs);
